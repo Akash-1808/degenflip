@@ -6,10 +6,8 @@ Provably fair coin flip on Stellar. Choose heads or tails, bet 0.1–10 XLM, win
 
 | | |
 |---|---|
-| **Frontend** | `https://degenflip.vercel.app` |
-| **GitHub** | `https://github.com/YOUR_USERNAME/degenflip` |
-| **Contract** | `https://stellar.expert/explorer/testnet/contract/CONTRACT_ID` |
-| **Proof TX** | `https://stellar.expert/explorer/testnet/tx/TX_HASH` |
+| *Frontend* | https://degenflip.vercel.app |
+| *Contract* | https://stellar.expert/explorer/testnet/contract/CBXIKJXURO7PXF25OHZXY7T76MN6O7JD2XXL2ML24LA2AOSKODWXWW4L |
 
 ## How It Works
 
