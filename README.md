@@ -6,8 +6,8 @@ Provably fair coin flip on Stellar. Choose heads or tails, bet 0.1–10 XLM, win
 
 | | |
 |---|---|
-| *Frontend* | https://degenflip.vercel.app |
-| *Contract* | https://stellar.expert/explorer/testnet/contract/CBXIKJXURO7PXF25OHZXY7T76MN6O7JD2XXL2ML24LA2AOSKODWXWW4L |
+| **Frontend** | `https://degenflip-app.vercel.app` |
+| **Contract** | `https://stellar.expert/explorer/testnet/contract/CCX4BWZRETLXAZUHJRNXJLCYSETK6IHHYO6LRZFNHLRA6RIZS25CI3SA` |
 
 ## How It Works
 
@@ -17,6 +17,16 @@ Provably fair coin flip on Stellar. Choose heads or tails, bet 0.1–10 XLM, win
 4. If player's choice matches: payout = `bet × 2 × 0.98` transferred immediately
 5. If wrong: bet stays in the house bank
 
+## Why This Project Matters
+
+This project turns a familiar real-world workflow into a verifiable on-chain primitive on Stellar: transparent state transitions, user-authenticated actions, and deterministic outcomes.
+
+## Architecture
+
+- **Smart Contract Layer**: Soroban contract enforces business rules, authorization, and state transitions.
+- **Client Layer**: React + Vite frontend handles wallet UX, transaction composition, and real-time status views.
+- **Wallet/Auth Layer**: Freighter signs every state-changing action so operations are attributable and non-repudiable.
+- **Infra Layer**: Stellar Testnet + Soroban RPC for execution; Vercel for frontend hosting.
 ## Contract Functions
 
 ```rust
@@ -45,3 +55,6 @@ bank_balance(xlm_token) -> i128
 chmod +x scripts/deploy.sh && ./scripts/deploy.sh
 cd frontend && npm install && npm run dev
 ```
+
+
+
